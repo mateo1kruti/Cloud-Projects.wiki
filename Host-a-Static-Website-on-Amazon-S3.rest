@@ -132,7 +132,6 @@ Replace YOUR_BUCKET_NAME with the exact name of your bucket.
 Save your changes.
 
 Now, anyone can view your files when they visit your website link.
-https://mystaticwebsite-m25.s3.us-east-1.amazonaws.com/index.html
 
 ⚙️ Step 4: Enable Static Website Hosting
 
@@ -159,3 +158,6 @@ http://my-portfolio-site.s3-website-us-east-1.amazonaws.com
 Now, let’s test it out. Copy the endpoint URL from the static website hosting section, open your browser, and paste it in. You should see your website load right away! 🎉
 
 If it doesn’t load, double-check that your index.html file is in the bucket and that your bucket policy is correct.
+https://mystaticwebsite-m25.s3.us-east-1.amazonaws.com/index.html
+Cheers from the Cloud 🥂
+
