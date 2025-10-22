@@ -1,6 +1,6 @@
 🌐 How to Host a Static Website on Amazon S3
 
-First, we need to get your static website live on the internet — and the easiest way to do that (without worrying about servers or complex setups) is by using Amazon S3. It’s fast, affordable, and perfect for hosting simple sites built with HTML, CSS, and JavaScript.
+First, we need to get your static website live on the internet — and the easiest way to do that (without worrying about servers or complex setups) is by using Amazon S3. It’s fast, affordable, and perfect for hosting static sites .
 
 In this tutorial, we’ll go step by step through the whole process — from creating your S3 bucket to uploading your files, setting permissions, enabling static website hosting, and finally viewing your live website. By the end, you’ll have your own site hosted directly on Amazon S3, complete with a public URL that anyone can visit.
 
